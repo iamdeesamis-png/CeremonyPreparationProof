@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "description": "Approved secure facility and access controls",
+      "inspected_by_role": null,
+      "inspection_reference": null,
+      "item_id": "secure_facility",
+      "notes": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "description": "Approved HSM, model/firmware and security boundary",
+      "inspected_by_role": null,
+      "inspection_reference": null,
+      "item_id": "hsm",
+      "notes": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "description": "Dedicated trusted air-gapped workstation",
+      "inspected_by_role": null,
+      "inspection_reference": null,
+      "item_id": "air_gapped_machine",
+      "notes": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "description": "Tamper-evident storage and seals",
+      "inspected_by_role": null,
+      "inspection_reference": null,
+      "item_id": "tamper_evident_storage",
+      "notes": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "description": "Approved dual-control access devices",
+      "inspected_by_role": null,
+      "inspection_reference": null,
+      "item_id": "dual_control_devices",
+      "notes": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "description": "Verified clean boot media and toolchain",
+      "inspected_by_role": null,
+      "inspection_reference": null,
+      "item_id": "trusted_boot_media",
+      "notes": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "description": "Approved independent time source",
+      "inspected_by_role": null,
+      "inspection_reference": null,
+      "item_id": "time_source",
+      "notes": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "description": "Restricted evidence storage and backup/recovery plan",
+      "inspected_by_role": null,
+      "inspection_reference": null,
+      "item_id": "secure_evidence_storage",
+      "notes": null,
+      "status": "NOT_VERIFIED"
+    }
+  ],
+  "overall_status": "NOT_VERIFIED",
+  "schema": "CeremonyFacilityHardwareInventory/1"
+}

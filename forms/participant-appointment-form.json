@@ -1,0 +1,44 @@
+{
+  "schema": "PreparationForm/1",
+  "form": "participant-appointment-form.json",
+  "status": "BLANK_TEMPLATE_ONLY",
+  "fields": [
+    {
+      "name": "seat",
+      "value": null
+    },
+    {
+      "name": "appointment_status",
+      "value": null
+    },
+    {
+      "name": "participant_reference",
+      "value": null
+    },
+    {
+      "name": "authority_reference",
+      "value": null
+    },
+    {
+      "name": "appointment_record_reference",
+      "value": null
+    },
+    {
+      "name": "verification_receipt_reference",
+      "value": null
+    },
+    {
+      "name": "verified_by_role",
+      "value": null
+    },
+    {
+      "name": "identity_verification",
+      "value": null
+    },
+    {
+      "name": "independence_verification",
+      "value": null
+    }
+  ],
+  "no_real_data": true
+}

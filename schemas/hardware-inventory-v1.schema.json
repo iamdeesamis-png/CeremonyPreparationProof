@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"CeremonyFacilityHardwareInventory/1","type":"object","required":["schema","overall_status","items"],"properties":{"schema":{"const":"CeremonyFacilityHardwareInventory/1"},"overall_status":{"enum":["NOT_VERIFIED","VERIFIED_READY"]},"items":{"type":"array","minItems":8}}}

@@ -1,0 +1,40 @@
+{
+  "schema": "PreparationForm/1",
+  "form": "chain-of-custody-form.json",
+  "status": "BLANK_TEMPLATE_ONLY",
+  "fields": [
+    {
+      "name": "asset_reference",
+      "value": null
+    },
+    {
+      "name": "handoff_event",
+      "value": null
+    },
+    {
+      "name": "from_role",
+      "value": null
+    },
+    {
+      "name": "to_role",
+      "value": null
+    },
+    {
+      "name": "seal_reference",
+      "value": null
+    },
+    {
+      "name": "timestamp_evidence_reference",
+      "value": null
+    },
+    {
+      "name": "witness_reference",
+      "value": null
+    },
+    {
+      "name": "receipt_reference",
+      "value": null
+    }
+  ],
+  "no_real_data": true
+}

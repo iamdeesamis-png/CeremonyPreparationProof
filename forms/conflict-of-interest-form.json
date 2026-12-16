@@ -1,0 +1,32 @@
+{
+  "schema": "PreparationForm/1",
+  "form": "conflict-of-interest-form.json",
+  "status": "BLANK_TEMPLATE_ONLY",
+  "fields": [
+    {
+      "name": "participant_reference",
+      "value": null
+    },
+    {
+      "name": "declared_conflicts",
+      "value": null
+    },
+    {
+      "name": "conflict_scope",
+      "value": null
+    },
+    {
+      "name": "mitigation_plan_reference",
+      "value": null
+    },
+    {
+      "name": "independent_reviewer_role",
+      "value": null
+    },
+    {
+      "name": "review_decision",
+      "value": null
+    }
+  ],
+  "no_real_data": true
+}

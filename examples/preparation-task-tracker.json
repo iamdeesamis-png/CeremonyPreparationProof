@@ -1,0 +1,124 @@
+{
+  "schema": "CeremonyPreparationTaskTracker/1",
+  "status": "NOT_STARTED",
+  "tasks": [
+    {
+      "completion_evidence": null,
+      "depends_on": [],
+      "exit_criteria": "Signed scope decision; no execution authority implied.",
+      "id": "P01",
+      "owner_role": "owner",
+      "status": "NOT_STARTED",
+      "title": "Approve ceremony scope and appoint owner"
+    },
+    {
+      "completion_evidence": null,
+      "depends_on": [
+        "P01"
+      ],
+      "exit_criteria": "Custodian, CA, TSA and auditor distinct and verified.",
+      "id": "P02",
+      "owner_role": "owner",
+      "status": "NOT_STARTED",
+      "title": "Appoint four-person critical separation"
+    },
+    {
+      "completion_evidence": null,
+      "depends_on": [
+        "P01"
+      ],
+      "exit_criteria": "Both witness identities and independence verified.",
+      "id": "P03",
+      "owner_role": "owner",
+      "status": "NOT_STARTED",
+      "title": "Appoint two independent witnesses"
+    },
+    {
+      "completion_evidence": null,
+      "depends_on": [
+        "P01"
+      ],
+      "exit_criteria": "Operators, infrastructure and control domains distinct.",
+      "id": "P04",
+      "owner_role": "owner",
+      "status": "NOT_STARTED",
+      "title": "Appoint two independent monitor operators"
+    },
+    {
+      "completion_evidence": null,
+      "depends_on": [
+        "P02"
+      ],
+      "exit_criteria": "All mandatory facility/hardware items independently inspected.",
+      "id": "P05",
+      "owner_role": "root_custodian",
+      "status": "NOT_STARTED",
+      "title": "Verify secure facility and hardware inventory"
+    },
+    {
+      "completion_evidence": null,
+      "depends_on": [
+        "P03",
+        "P04"
+      ],
+      "exit_criteria": "Two independently administered channels validated.",
+      "id": "P06",
+      "owner_role": "auditor",
+      "status": "NOT_STARTED",
+      "title": "Approve fingerprint publication channels"
+    },
+    {
+      "completion_evidence": null,
+      "depends_on": [
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "exit_criteria": "All schemas/forms and Repo32 mapping version-checked.",
+      "id": "P07",
+      "owner_role": "auditor",
+      "status": "NOT_STARTED",
+      "title": "Assemble evidence kit and forms"
+    },
+    {
+      "completion_evidence": null,
+      "depends_on": [
+        "P02",
+        "P03",
+        "P04"
+      ],
+      "exit_criteria": "All conflicts declared and independently resolved.",
+      "id": "P08",
+      "owner_role": "owner",
+      "status": "NOT_STARTED",
+      "title": "Complete conflict declarations and readiness reviews"
+    },
+    {
+      "completion_evidence": null,
+      "depends_on": [
+        "P07",
+        "P08"
+      ],
+      "exit_criteria": "Repo33 rehearsal pass evidence reviewed; open findings closed.",
+      "id": "P09",
+      "owner_role": "auditor",
+      "status": "NOT_STARTED",
+      "title": "Confirm rehearsal evidence and corrective actions"
+    },
+    {
+      "completion_evidence": null,
+      "depends_on": [
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09"
+      ],
+      "exit_criteria": "All go/no-go prerequisites PASS; facility and participants confirm.",
+      "id": "P10",
+      "owner_role": "owner",
+      "status": "NOT_STARTED",
+      "title": "Schedule in-person ceremony appointment"
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "appointments": [
+    {
+      "appointment_record_reference": null,
+      "appointment_status": "UNAPPOINTED",
+      "authority_reference": null,
+      "conflict_declaration": {
+        "conflicts": [],
+        "mitigation": null,
+        "status": "NOT_SUBMITTED"
+      },
+      "control_domain_reference": null,
+      "criteria": [
+        "identity_verified_in_person",
+        "authority_verified",
+        "hsm_training_current",
+        "no_ca_tsa_auditor_or_witness_role"
+      ],
+      "criteria_results": {
+        "authority_verified": "NOT_VERIFIED",
+        "hsm_training_current": "NOT_VERIFIED",
+        "identity_verified_in_person": "NOT_VERIFIED",
+        "no_ca_tsa_auditor_or_witness_role": "NOT_VERIFIED"
+      },
+      "identity_verification": "NOT_VERIFIED",
+      "independence_verification": "NOT_VERIFIED",
+      "infrastructure_domain_reference": null,
+      "organizational_domain_reference": null,
+      "participant_reference": null,
+      "role_description": "Controls approved HSM custody and root ceremony.",
+      "seat": "root_custodian",
+      "verification_receipt_reference": null,
+      "verified_by_role": null
+    },
+    {
+      "appointment_record_reference": null,
+      "appointment_status": "UNAPPOINTED",
+      "authority_reference": null,
+      "conflict_declaration": {
+        "conflicts": [],
+        "mitigation": null,
+        "status": "NOT_SUBMITTED"
+      },
+      "control_domain_reference": null,
+      "criteria": [
+        "identity_verified_in_person",
+        "authority_verified",
+        "ca_policy_training_current",
+        "not_root_custodian_or_auditor"
+      ],
+      "criteria_results": {
+        "authority_verified": "NOT_VERIFIED",
+        "ca_policy_training_current": "NOT_VERIFIED",
+        "identity_verified_in_person": "NOT_VERIFIED",
+        "not_root_custodian_or_auditor": "NOT_VERIFIED"
+      },
+      "identity_verification": "NOT_VERIFIED",
+      "independence_verification": "NOT_VERIFIED",
+      "infrastructure_domain_reference": null,
+      "organizational_domain_reference": null,
+      "participant_reference": null,
+      "role_description": "Operates CA under approved certificate policy.",
+      "seat": "ca_operator",
+      "verification_receipt_reference": null,
+      "verified_by_role": null
+    },
+    {
+      "appointment_record_reference": null,
+      "appointment_status": "UNAPPOINTED",
+      "authority_reference": null,
+      "conflict_declaration": {
+        "conflicts": [],
+        "mitigation": null,
+        "status": "NOT_SUBMITTED"
+      },
+      "control_domain_reference": null,
+      "criteria": [
+        "identity_verified_in_person",
+        "authority_verified",
+        "tsa_policy_training_current",
+        "not_root_custodian_or_ca_operator"
+      ],
+      "criteria_results": {
+        "authority_verified": "NOT_VERIFIED",
+        "identity_verified_in_person": "NOT_VERIFIED",
+        "not_root_custodian_or_ca_operator": "NOT_VERIFIED",
+        "tsa_policy_training_current": "NOT_VERIFIED"
+      },
+      "identity_verification": "NOT_VERIFIED",
+      "independence_verification": "NOT_VERIFIED",
+      "infrastructure_domain_reference": null,
+      "organizational_domain_reference": null,
+      "participant_reference": null,
+      "role_description": "Operates TSA and produces authenticated timestamp evidence.",
+      "seat": "tsa_operator",
+      "verification_receipt_reference": null,
+      "verified_by_role": null
+    },
+    {
+      "appointment_record_reference": null,
+      "appointment_status": "UNAPPOINTED",
+      "authority_reference": null,
+      "conflict_declaration": {
+        "conflicts": [],
+        "mitigation": null,
+        "status": "NOT_SUBMITTED"
+      },
+      "control_domain_reference": null,
+      "criteria": [
+        "identity_verified_in_person",
+        "audit_independence_confirmed",
+        "no_evidence_producer_role",
+        "conflict_reviewed"
+      ],
+      "criteria_results": {
+        "audit_independence_confirmed": "NOT_VERIFIED",
+        "conflict_reviewed": "NOT_VERIFIED",
+        "identity_verified_in_person": "NOT_VERIFIED",
+        "no_evidence_producer_role": "NOT_VERIFIED"
+      },
+      "identity_verification": "NOT_VERIFIED",
+      "independence_verification": "NOT_VERIFIED",
+      "infrastructure_domain_reference": null,
+      "organizational_domain_reference": null,
+      "participant_reference": null,
+      "role_description": "Independently reviews all ceremony evidence; cannot produce it.",
+      "seat": "auditor",
+      "verification_receipt_reference": null,
+      "verified_by_role": null
+    },
+    {
+      "appointment_record_reference": null,
+      "appointment_status": "UNAPPOINTED",
+      "authority_reference": null,
+      "conflict_declaration": {
+        "conflicts": [],
+        "mitigation": null,
+        "status": "NOT_SUBMITTED"
+      },
+      "control_domain_reference": null,
+      "criteria": [
+        "identity_verified_in_person",
+        "witness_independence_confirmed",
+        "no_producer_role",
+        "conflict_reviewed"
+      ],
+      "criteria_results": {
+        "conflict_reviewed": "NOT_VERIFIED",
+        "identity_verified_in_person": "NOT_VERIFIED",
+        "no_producer_role": "NOT_VERIFIED",
+        "witness_independence_confirmed": "NOT_VERIFIED"
+      },
+      "identity_verification": "NOT_VERIFIED",
+      "independence_verification": "NOT_VERIFIED",
+      "infrastructure_domain_reference": null,
+      "organizational_domain_reference": null,
+      "participant_reference": null,
+      "role_description": "Independent physical witness; no role overlap or self-witnessing.",
+      "seat": "witness_a",
+      "verification_receipt_reference": null,
+      "verified_by_role": null
+    },
+    {
+      "appointment_record_reference": null,
+      "appointment_status": "UNAPPOINTED",
+      "authority_reference": null,
+      "conflict_declaration": {
+        "conflicts": [],
+        "mitigation": null,
+        "status": "NOT_SUBMITTED"
+      },
+      "control_domain_reference": null,
+      "criteria": [
+        "identity_verified_in_person",
+        "witness_independence_confirmed",
+        "different_person_from_witness_a",
+        "different_control_relationship"
+      ],
+      "criteria_results": {
+        "different_control_relationship": "NOT_VERIFIED",
+        "different_person_from_witness_a": "NOT_VERIFIED",
+        "identity_verified_in_person": "NOT_VERIFIED",
+        "witness_independence_confirmed": "NOT_VERIFIED"
+      },
+      "identity_verification": "NOT_VERIFIED",
+      "independence_verification": "NOT_VERIFIED",
+      "infrastructure_domain_reference": null,
+      "organizational_domain_reference": null,
+      "participant_reference": null,
+      "role_description": "Second independent physical witness; independent from witness A.",
+      "seat": "witness_b",
+      "verification_receipt_reference": null,
+      "verified_by_role": null
+    },
+    {
+      "appointment_record_reference": null,
+      "appointment_status": "UNAPPOINTED",
+      "authority_reference": null,
+      "conflict_declaration": {
+        "conflicts": [],
+        "mitigation": null,
+        "status": "NOT_SUBMITTED"
+      },
+      "control_domain_reference": null,
+      "criteria": [
+        "identity_verified_in_person",
+        "monitor_authority_verified",
+        "infrastructure_domain_recorded",
+        "control_domain_recorded"
+      ],
+      "criteria_results": {
+        "control_domain_recorded": "NOT_VERIFIED",
+        "identity_verified_in_person": "NOT_VERIFIED",
+        "infrastructure_domain_recorded": "NOT_VERIFIED",
+        "monitor_authority_verified": "NOT_VERIFIED"
+      },
+      "identity_verification": "NOT_VERIFIED",
+      "independence_verification": "NOT_VERIFIED",
+      "infrastructure_domain_reference": null,
+      "organizational_domain_reference": null,
+      "participant_reference": null,
+      "role_description": "Operates monitor A in distinct infrastructure/control domain.",
+      "seat": "monitor_operator_a",
+      "verification_receipt_reference": null,
+      "verified_by_role": null
+    },
+    {
+      "appointment_record_reference": null,
+      "appointment_status": "UNAPPOINTED",
+      "authority_reference": null,
+      "conflict_declaration": {
+        "conflicts": [],
+        "mitigation": null,
+        "status": "NOT_SUBMITTED"
+      },
+      "control_domain_reference": null,
+      "criteria": [
+        "identity_verified_in_person",
+        "monitor_authority_verified",
+        "different_operator_from_monitor_a",
+        "different_infrastructure_and_control_domain"
+      ],
+      "criteria_results": {
+        "different_infrastructure_and_control_domain": "NOT_VERIFIED",
+        "different_operator_from_monitor_a": "NOT_VERIFIED",
+        "identity_verified_in_person": "NOT_VERIFIED",
+        "monitor_authority_verified": "NOT_VERIFIED"
+      },
+      "identity_verification": "NOT_VERIFIED",
+      "independence_verification": "NOT_VERIFIED",
+      "infrastructure_domain_reference": null,
+      "organizational_domain_reference": null,
+      "participant_reference": null,
+      "role_description": "Operates monitor B in distinct infrastructure/control domain.",
+      "seat": "monitor_operator_b",
+      "verification_receipt_reference": null,
+      "verified_by_role": null
+    },
+    {
+      "appointment_record_reference": null,
+      "appointment_status": "UNAPPOINTED",
+      "authority_reference": null,
+      "conflict_declaration": {
+        "conflicts": [],
+        "mitigation": null,
+        "status": "NOT_SUBMITTED"
+      },
+      "control_domain_reference": null,
+      "criteria": [
+        "identity_verified_in_person",
+        "owner_authority_verified",
+        "scope_approval_recorded"
+      ],
+      "criteria_results": {
+        "identity_verified_in_person": "NOT_VERIFIED",
+        "owner_authority_verified": "NOT_VERIFIED",
+        "scope_approval_recorded": "NOT_VERIFIED"
+      },
+      "identity_verification": "NOT_VERIFIED",
+      "independence_verification": "NOT_VERIFIED",
+      "infrastructure_domain_reference": null,
+      "organizational_domain_reference": null,
+      "participant_reference": null,
+      "role_description": "Approves scope, attends and records owner decisions; cannot self-certify ceremony evidence.",
+      "seat": "owner",
+      "verification_receipt_reference": null,
+      "verified_by_role": null
+    }
+  ],
+  "schema": "CeremonyParticipantAppointmentRegister/1",
+  "status": "PREPARATION_INCOMPLETE"
+}

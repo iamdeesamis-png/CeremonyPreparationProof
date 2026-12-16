@@ -1,0 +1,28 @@
+{
+  "schema": "PreparationForm/1",
+  "form": "ceremony-scheduling-form.json",
+  "status": "BLANK_TEMPLATE_ONLY",
+  "fields": [
+    {
+      "name": "facility_reference",
+      "value": null
+    },
+    {
+      "name": "proposed_date_reference",
+      "value": null
+    },
+    {
+      "name": "participant_attendance_confirmation_reference",
+      "value": null
+    },
+    {
+      "name": "access_confirmation_reference",
+      "value": null
+    },
+    {
+      "name": "go_no_go_decision_reference",
+      "value": null
+    }
+  ],
+  "no_real_data": true
+}

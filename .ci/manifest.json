@@ -1,0 +1,24 @@
+{
+  "name": "CeremonyPreparationProof offline CI",
+  "version": 1,
+  "runtime": "Python standard library",
+  "network": false,
+  "package_install": false,
+  "production_execution": false,
+  "deployment": false,
+  "commands": [
+    "python3 -m compileall -q cpp tests",
+    "python3 -m unittest discover -s tests -v",
+    "python3 -m cpp initialize",
+    "python3 -m cpp go-no-go",
+    "python3 -m cpp live-evaluate",
+    "python3 -m cpp verify-audit",
+    "python3 -m cpp build-bundle",
+    "python3 -m cpp verify-bundle"
+  ],
+  "required_live_state": {
+    "preparation": "INCOMPLETE",
+    "ceremony": "NOT_SCHEDULED",
+    "production": "BLOCKED_L0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "PreparationForm/1",
+  "form": "fingerprint-channel-receipt-form.json",
+  "status": "BLANK_TEMPLATE_ONLY",
+  "fields": [
+    {
+      "name": "channel_id",
+      "value": null
+    },
+    {
+      "name": "administrator_reference",
+      "value": null
+    },
+    {
+      "name": "infrastructure_reference",
+      "value": null
+    },
+    {
+      "name": "control_domain_reference",
+      "value": null
+    },
+    {
+      "name": "publication_receipt_reference",
+      "value": null
+    },
+    {
+      "name": "independent_retrieval_reference",
+      "value": null
+    },
+    {
+      "name": "fingerprint_comparison_result",
+      "value": null
+    }
+  ],
+  "no_real_data": true
+}

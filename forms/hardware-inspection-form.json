@@ -1,0 +1,32 @@
+{
+  "schema": "PreparationForm/1",
+  "form": "hardware-inspection-form.json",
+  "status": "BLANK_TEMPLATE_ONLY",
+  "fields": [
+    {
+      "name": "item_id",
+      "value": null
+    },
+    {
+      "name": "model_or_asset_reference",
+      "value": null
+    },
+    {
+      "name": "inspection_reference",
+      "value": null
+    },
+    {
+      "name": "inspector_role",
+      "value": null
+    },
+    {
+      "name": "tamper_evidence_reference",
+      "value": null
+    },
+    {
+      "name": "status",
+      "value": null
+    }
+  ],
+  "no_real_data": true
+}

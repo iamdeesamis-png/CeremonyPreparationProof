@@ -1,0 +1,91 @@
+{
+  "forms": [
+    {
+      "name": "participant-appointment-form.json",
+      "status": "BLANK_TEMPLATE_ONLY"
+    },
+    {
+      "name": "conflict-of-interest-form.json",
+      "status": "BLANK_TEMPLATE_ONLY"
+    },
+    {
+      "name": "hardware-inspection-form.json",
+      "status": "BLANK_TEMPLATE_ONLY"
+    },
+    {
+      "name": "fingerprint-channel-receipt-form.json",
+      "status": "BLANK_TEMPLATE_ONLY"
+    },
+    {
+      "name": "ceremony-scheduling-form.json",
+      "status": "BLANK_TEMPLATE_ONLY"
+    },
+    {
+      "name": "go-no-go-signoff-form.json",
+      "status": "BLANK_TEMPLATE_ONLY"
+    },
+    {
+      "name": "chain-of-custody-form.json",
+      "status": "BLANK_TEMPLATE_ONLY"
+    },
+    {
+      "name": "auditor-evidence-review-form.json",
+      "status": "BLANK_TEMPLATE_ONLY"
+    }
+  ],
+  "repo32_gate_mapping": {
+    "fields": {
+      "custody_record": "signed HSM custody chain",
+      "fingerprint_crosscheck": "two independent channels agree",
+      "independent_review": "independent auditor receipt",
+      "source_provenance": "INDEPENDENTLY_VERIFIABLE",
+      "synthetic": "false only after real ceremony",
+      "verifications": "Repo32 cryptographic validation"
+    },
+    "source": "Repo33 tcrp/spec.py"
+  },
+  "repo33_schema_copies": [
+    {
+      "artifact": "ceremony-transcript-v1.schema.json",
+      "copied_as": "repo33-ceremony-transcript-v1.schema.json",
+      "sha256": "840679e3bddcda8dc3ebdc17ca3661d47e09a1be1c5dbe2256546cdc32a49f80",
+      "source_repository": "TrustCeremonyRehearsalProof",
+      "status": "COPIED_READ_ONLY_SOURCE"
+    },
+    {
+      "artifact": "custody-record-v1.schema.json",
+      "copied_as": "repo33-custody-record-v1.schema.json",
+      "sha256": "bf39d56c355165e83c0ca6ec3f6fe48ff97cadef81f5c348718f8552fba18746",
+      "source_repository": "TrustCeremonyRehearsalProof",
+      "status": "COPIED_READ_ONLY_SOURCE"
+    },
+    {
+      "artifact": "fingerprint-publication-v1.schema.json",
+      "copied_as": "repo33-fingerprint-publication-v1.schema.json",
+      "sha256": "9298c98d57de9131f3dd40d8c72d79fdcd5ff4004a6c3257327b6953ad208984",
+      "source_repository": "TrustCeremonyRehearsalProof",
+      "status": "COPIED_READ_ONLY_SOURCE"
+    },
+    {
+      "artifact": "production-ceremony-intake-v1.schema.json",
+      "copied_as": "repo33-production-ceremony-intake-v1.schema.json",
+      "sha256": "f71bf833cb60e691d7559e89139ec9ed708e60ea6fe2fc6f14937dfd7d17a5e8",
+      "source_repository": "TrustCeremonyRehearsalProof",
+      "status": "COPIED_READ_ONLY_SOURCE"
+    }
+  ],
+  "required_evidence": [
+    "signed ceremony transcript",
+    "continuous custody log",
+    "two fingerprint publication receipts and independent retrievals",
+    "CA certificate chain and policy",
+    "fresh authenticated CRL/OCSP",
+    "authenticated TSA token",
+    "independent monitor identity evidence",
+    "participant appointment/separation record",
+    "independent auditor review"
+  ],
+  "schema": "CeremonyEvidenceKitManifest/1",
+  "status": "READY",
+  "warning": "Evidence kit readiness means templates and mappings exist only. It is not real evidence or production acceptance."
+}

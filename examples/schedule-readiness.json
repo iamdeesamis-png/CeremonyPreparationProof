@@ -1,0 +1,7 @@
+{
+  "facility_date_confirmed": false,
+  "participant_attendance_confirmed": false,
+  "scheduled": false,
+  "schema": "CeremonyScheduleReadiness/1",
+  "status": "NOT_CONFIRMED"
+}

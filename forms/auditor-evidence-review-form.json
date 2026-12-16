@@ -1,0 +1,32 @@
+{
+  "schema": "PreparationForm/1",
+  "form": "auditor-evidence-review-form.json",
+  "status": "BLANK_TEMPLATE_ONLY",
+  "fields": [
+    {
+      "name": "evidence_reference",
+      "value": null
+    },
+    {
+      "name": "sha256",
+      "value": null
+    },
+    {
+      "name": "source_provenance",
+      "value": null
+    },
+    {
+      "name": "signature_verification_reference",
+      "value": null
+    },
+    {
+      "name": "independent_review_decision",
+      "value": null
+    },
+    {
+      "name": "reviewer_reference",
+      "value": null
+    }
+  ],
+  "no_real_data": true
+}

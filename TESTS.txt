@@ -1,0 +1,38 @@
+test_audit_allowlist_redacts_names (test_preparation.PreparationTests.test_audit_allowlist_redacts_names) ... ok
+test_audit_hash_chain (test_preparation.PreparationTests.test_audit_hash_chain) ... ok
+test_audit_tampering_detected (test_preparation.PreparationTests.test_audit_tampering_detected) ... ok
+test_channel_missing_retrieval_receipt_blocks (test_preparation.PreparationTests.test_channel_missing_retrieval_receipt_blocks) ... ok
+test_conflict_missing_declaration_blocks (test_preparation.PreparationTests.test_conflict_missing_declaration_blocks) ... ok
+test_conflicted_participant_blocked (test_preparation.PreparationTests.test_conflicted_participant_blocked) ... ok
+test_duplicate_person_refs_blocked (test_preparation.PreparationTests.test_duplicate_person_refs_blocked) ... ok
+test_evidence_kit_contains_repo33_schemas (test_preparation.PreparationTests.test_evidence_kit_contains_repo33_schemas) ... ok
+test_evidence_kit_not_production_evidence (test_preparation.PreparationTests.test_evidence_kit_not_production_evidence) ... ok
+test_forged_appointment_without_independent_receipt_blocked (test_preparation.PreparationTests.test_forged_appointment_without_independent_receipt_blocked) ... ok
+test_forged_rehearsal_pass_label_does_not_override_other_gates (test_preparation.PreparationTests.test_forged_rehearsal_pass_label_does_not_override_other_gates) ... ok
+test_four_person_core_conflation_blocked (test_preparation.PreparationTests.test_four_person_core_conflation_blocked) ... ok
+test_four_person_core_definition (test_preparation.PreparationTests.test_four_person_core_definition) ... ok
+test_fuzz_channels_inputs_fail_closed (test_preparation.PreparationTests.test_fuzz_channels_inputs_fail_closed) ... ok
+test_fuzz_inventory_inputs_fail_closed (test_preparation.PreparationTests.test_fuzz_inventory_inputs_fail_closed) ... ok
+test_fuzz_register_inputs_fail_closed (test_preparation.PreparationTests.test_fuzz_register_inputs_fail_closed) ... ok
+test_fuzz_tracker_inputs_fail_closed (test_preparation.PreparationTests.test_fuzz_tracker_inputs_fail_closed) ... ok
+test_hardware_verified_without_inspection_receipt_blocks (test_preparation.PreparationTests.test_hardware_verified_without_inspection_receipt_blocks) ... ok
+test_inventory_exact_hardware_count (test_preparation.PreparationTests.test_inventory_exact_hardware_count) ... ok
+test_live_appointments_all_unappointed (test_preparation.PreparationTests.test_live_appointments_all_unappointed) ... ok
+test_missing_hardware_blocks (test_preparation.PreparationTests.test_missing_hardware_blocks) ... ok
+test_missing_hardware_record_blocks (test_preparation.PreparationTests.test_missing_hardware_record_blocks) ... ok
+test_monitor_common_domain_conflict_blocked (test_preparation.PreparationTests.test_monitor_common_domain_conflict_blocked) ... ok
+test_nine_seats_present (test_preparation.PreparationTests.test_nine_seats_present) ... ok
+test_no_go_exact_live_state (test_preparation.PreparationTests.test_no_go_exact_live_state) ... ok
+test_premature_go_claim_blocks (test_preparation.PreparationTests.test_premature_go_claim_blocks) ... ok
+test_risk_register_has_critical_premature_go (test_preparation.PreparationTests.test_risk_register_has_critical_premature_go) ... ok
+test_shared_publication_admin_blocks (test_preparation.PreparationTests.test_shared_publication_admin_blocks) ... ok
+test_single_publication_channel_blocks (test_preparation.PreparationTests.test_single_publication_channel_blocks) ... ok
+test_task_cannot_complete_before_dependency (test_preparation.PreparationTests.test_task_cannot_complete_before_dependency) ... ok
+test_task_completion_requires_evidence (test_preparation.PreparationTests.test_task_completion_requires_evidence) ... ok
+test_task_dependencies_valid (test_preparation.PreparationTests.test_task_dependencies_valid) ... ok
+test_witness_shared_organization_blocked (test_preparation.PreparationTests.test_witness_shared_organization_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.008s
+
+OK

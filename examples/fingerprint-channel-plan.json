@@ -1,0 +1,38 @@
+{
+  "algorithm": "SHA-256",
+  "channels": [
+    {
+      "administrator_reference": null,
+      "authentication_method_reference": null,
+      "channel_id": "channel_a",
+      "control_domain_reference": null,
+      "independence_requirement": "Separate administrator, credentials, infrastructure and control plane.",
+      "independent_retrieval_reference": null,
+      "infrastructure_reference": null,
+      "publication_receipt_reference": null,
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "administrator_reference": null,
+      "authentication_method_reference": null,
+      "channel_id": "channel_b",
+      "control_domain_reference": null,
+      "independence_requirement": "Different administrator, credentials, infrastructure and control plane from Channel A.",
+      "independent_retrieval_reference": null,
+      "infrastructure_reference": null,
+      "publication_receipt_reference": null,
+      "status": "NOT_VERIFIED"
+    }
+  ],
+  "fingerprint_source": "Root public key reference from approved HSM ceremony; no key material stored here.",
+  "schema": "FingerprintPublicationChannelPlan/1",
+  "status": "NOT_VERIFIED",
+  "verification_procedure": [
+    "Derive fingerprint from public-key reference using independently reviewed SHA-256 procedure.",
+    "Publish through Channel A; preserve authenticated publication receipt.",
+    "Publish through Channel B under a different administrator, credentials, infrastructure and control plane.",
+    "Independent witness retrieves both publications directly, not through the publisher.",
+    "Compare exact lowercase fingerprint strings and algorithm; mismatch or unavailable channel means NO-GO.",
+    "Record references and hashes only; never put private keys or secrets in the evidence package."
+  ]
+}

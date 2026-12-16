@@ -1,0 +1,75 @@
+{
+  "risks": [
+    {
+      "id": "R01",
+      "mitigation": "Appointment register, in-person identity and authority checks; NO-GO on absence.",
+      "risk": "Participant unavailable or substituted",
+      "severity": "HIGH",
+      "status": "OPEN"
+    },
+    {
+      "id": "R02",
+      "mitigation": "Four-person core separation, independent witness/auditor and written conflict mitigation.",
+      "risk": "Role conflict, collusion or self-audit",
+      "severity": "CRITICAL",
+      "status": "OPEN"
+    },
+    {
+      "id": "R03",
+      "mitigation": "Independent inspection of model/firmware, secure facility, dual control and tamper evidence.",
+      "risk": "HSM or facility unsuitable",
+      "severity": "CRITICAL",
+      "status": "OPEN"
+    },
+    {
+      "id": "R04",
+      "mitigation": "Different administrators, infrastructure, credentials and independent retrieval.",
+      "risk": "Fingerprint publication channels share control plane",
+      "severity": "CRITICAL",
+      "status": "OPEN"
+    },
+    {
+      "id": "R05",
+      "mitigation": "Continuous witnessed custody log, sealed handoffs and stop on any gap.",
+      "risk": "Custody evidence gap",
+      "severity": "CRITICAL",
+      "status": "OPEN"
+    },
+    {
+      "id": "R06",
+      "mitigation": "Pin Repo33 schema hashes and Repo32 gate mapping; reverify before ceremony.",
+      "risk": "Evidence kit stale or schema drift",
+      "severity": "HIGH",
+      "status": "OPEN"
+    },
+    {
+      "id": "R07",
+      "mitigation": "Freshness checks and fail-closed acceptance; no ceremony continuation.",
+      "risk": "TSA, revocation or time source unavailable",
+      "severity": "HIGH",
+      "status": "OPEN"
+    },
+    {
+      "id": "R08",
+      "mitigation": "Reference-only forms, strict audit allowlist, no secrets or identity scans.",
+      "risk": "Sensitive data leaks into preparation artifacts",
+      "severity": "HIGH",
+      "status": "OPEN"
+    },
+    {
+      "id": "R09",
+      "mitigation": "Derived GO gate, no manual override, scheduling disabled until every prerequisite passes.",
+      "risk": "Premature GO or scheduling claim",
+      "severity": "CRITICAL",
+      "status": "OPEN"
+    },
+    {
+      "id": "R10",
+      "mitigation": "Persistent labels and production state fixed BLOCKED_L0 until independent real evidence accepted.",
+      "risk": "Rehearsal mistaken for production proof",
+      "severity": "CRITICAL",
+      "status": "OPEN"
+    }
+  ],
+  "schema": "CeremonyPreparationRiskRegister/1"
+}

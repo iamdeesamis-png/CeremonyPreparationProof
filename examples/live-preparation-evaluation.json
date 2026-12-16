@@ -1,0 +1,9 @@
+{
+  "ceremony": "NOT_SCHEDULED",
+  "go_no_go": "NO_GO",
+  "preparation": "INCOMPLETE",
+  "production": "BLOCKED_L0",
+  "production_trust": "NOT_VERIFIED",
+  "reason": "No actual participants are appointed/verified; facility and hardware are NOT VERIFIED; channels are NOT VERIFIED; ceremony scheduling requires all go criteria.",
+  "schema": "CeremonyPreparationLiveEvaluation/1"
+}

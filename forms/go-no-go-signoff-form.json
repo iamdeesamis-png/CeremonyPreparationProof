@@ -1,0 +1,48 @@
+{
+  "schema": "PreparationForm/1",
+  "form": "go-no-go-signoff-form.json",
+  "status": "BLANK_TEMPLATE_ONLY",
+  "fields": [
+    {
+      "name": "all_nine_seats_verified",
+      "value": null
+    },
+    {
+      "name": "four_person_separation_pass",
+      "value": null
+    },
+    {
+      "name": "conflicts_resolved",
+      "value": null
+    },
+    {
+      "name": "hardware_ready",
+      "value": null
+    },
+    {
+      "name": "two_channels_verified",
+      "value": null
+    },
+    {
+      "name": "repo33_rehearsal_pass",
+      "value": null
+    },
+    {
+      "name": "evidence_kit_ready",
+      "value": null
+    },
+    {
+      "name": "dependencies_complete",
+      "value": null
+    },
+    {
+      "name": "decision",
+      "value": null
+    },
+    {
+      "name": "reviewer_reference",
+      "value": null
+    }
+  ],
+  "no_real_data": true
+}

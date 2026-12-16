@@ -1,0 +1,895 @@
+{
+  "audit": {
+    "entries": 21,
+    "head": "f3119280ad6e59c969a5b3b8e8fb960ec1fca604a30af00e7b9a14adda6ad385",
+    "valid": true
+  },
+  "bundle_sha256": "521276637ffca9b2aad327177741fb3290ad0f28a5d114a28e5ec93264090ccc",
+  "ceremony": "NOT_SCHEDULED",
+  "contents": {
+    "evidence-kit-manifest.json": {
+      "forms": [
+        {
+          "name": "participant-appointment-form.json",
+          "status": "BLANK_TEMPLATE_ONLY"
+        },
+        {
+          "name": "conflict-of-interest-form.json",
+          "status": "BLANK_TEMPLATE_ONLY"
+        },
+        {
+          "name": "hardware-inspection-form.json",
+          "status": "BLANK_TEMPLATE_ONLY"
+        },
+        {
+          "name": "fingerprint-channel-receipt-form.json",
+          "status": "BLANK_TEMPLATE_ONLY"
+        },
+        {
+          "name": "ceremony-scheduling-form.json",
+          "status": "BLANK_TEMPLATE_ONLY"
+        },
+        {
+          "name": "go-no-go-signoff-form.json",
+          "status": "BLANK_TEMPLATE_ONLY"
+        },
+        {
+          "name": "chain-of-custody-form.json",
+          "status": "BLANK_TEMPLATE_ONLY"
+        },
+        {
+          "name": "auditor-evidence-review-form.json",
+          "status": "BLANK_TEMPLATE_ONLY"
+        }
+      ],
+      "repo32_gate_mapping": {
+        "fields": {
+          "custody_record": "signed HSM custody chain",
+          "fingerprint_crosscheck": "two independent channels agree",
+          "independent_review": "independent auditor receipt",
+          "source_provenance": "INDEPENDENTLY_VERIFIABLE",
+          "synthetic": "false only after real ceremony",
+          "verifications": "Repo32 cryptographic validation"
+        },
+        "source": "Repo33 tcrp/spec.py"
+      },
+      "repo33_schema_copies": [
+        {
+          "artifact": "ceremony-transcript-v1.schema.json",
+          "copied_as": "repo33-ceremony-transcript-v1.schema.json",
+          "sha256": "840679e3bddcda8dc3ebdc17ca3661d47e09a1be1c5dbe2256546cdc32a49f80",
+          "source_repository": "TrustCeremonyRehearsalProof",
+          "status": "COPIED_READ_ONLY_SOURCE"
+        },
+        {
+          "artifact": "custody-record-v1.schema.json",
+          "copied_as": "repo33-custody-record-v1.schema.json",
+          "sha256": "bf39d56c355165e83c0ca6ec3f6fe48ff97cadef81f5c348718f8552fba18746",
+          "source_repository": "TrustCeremonyRehearsalProof",
+          "status": "COPIED_READ_ONLY_SOURCE"
+        },
+        {
+          "artifact": "fingerprint-publication-v1.schema.json",
+          "copied_as": "repo33-fingerprint-publication-v1.schema.json",
+          "sha256": "9298c98d57de9131f3dd40d8c72d79fdcd5ff4004a6c3257327b6953ad208984",
+          "source_repository": "TrustCeremonyRehearsalProof",
+          "status": "COPIED_READ_ONLY_SOURCE"
+        },
+        {
+          "artifact": "production-ceremony-intake-v1.schema.json",
+          "copied_as": "repo33-production-ceremony-intake-v1.schema.json",
+          "sha256": "f71bf833cb60e691d7559e89139ec9ed708e60ea6fe2fc6f14937dfd7d17a5e8",
+          "source_repository": "TrustCeremonyRehearsalProof",
+          "status": "COPIED_READ_ONLY_SOURCE"
+        }
+      ],
+      "required_evidence": [
+        "signed ceremony transcript",
+        "continuous custody log",
+        "two fingerprint publication receipts and independent retrievals",
+        "CA certificate chain and policy",
+        "fresh authenticated CRL/OCSP",
+        "authenticated TSA token",
+        "independent monitor identity evidence",
+        "participant appointment/separation record",
+        "independent auditor review"
+      ],
+      "schema": "CeremonyEvidenceKitManifest/1",
+      "status": "READY",
+      "warning": "Evidence kit readiness means templates and mappings exist only. It is not real evidence or production acceptance."
+    },
+    "facility-hardware-inventory.json": {
+      "items": [
+        {
+          "description": "Approved secure facility and access controls",
+          "inspected_by_role": null,
+          "inspection_reference": null,
+          "item_id": "secure_facility",
+          "notes": null,
+          "status": "NOT_VERIFIED"
+        },
+        {
+          "description": "Approved HSM, model/firmware and security boundary",
+          "inspected_by_role": null,
+          "inspection_reference": null,
+          "item_id": "hsm",
+          "notes": null,
+          "status": "NOT_VERIFIED"
+        },
+        {
+          "description": "Dedicated trusted air-gapped workstation",
+          "inspected_by_role": null,
+          "inspection_reference": null,
+          "item_id": "air_gapped_machine",
+          "notes": null,
+          "status": "NOT_VERIFIED"
+        },
+        {
+          "description": "Tamper-evident storage and seals",
+          "inspected_by_role": null,
+          "inspection_reference": null,
+          "item_id": "tamper_evident_storage",
+          "notes": null,
+          "status": "NOT_VERIFIED"
+        },
+        {
+          "description": "Approved dual-control access devices",
+          "inspected_by_role": null,
+          "inspection_reference": null,
+          "item_id": "dual_control_devices",
+          "notes": null,
+          "status": "NOT_VERIFIED"
+        },
+        {
+          "description": "Verified clean boot media and toolchain",
+          "inspected_by_role": null,
+          "inspection_reference": null,
+          "item_id": "trusted_boot_media",
+          "notes": null,
+          "status": "NOT_VERIFIED"
+        },
+        {
+          "description": "Approved independent time source",
+          "inspected_by_role": null,
+          "inspection_reference": null,
+          "item_id": "time_source",
+          "notes": null,
+          "status": "NOT_VERIFIED"
+        },
+        {
+          "description": "Restricted evidence storage and backup/recovery plan",
+          "inspected_by_role": null,
+          "inspection_reference": null,
+          "item_id": "secure_evidence_storage",
+          "notes": null,
+          "status": "NOT_VERIFIED"
+        }
+      ],
+      "overall_status": "NOT_VERIFIED",
+      "schema": "CeremonyFacilityHardwareInventory/1"
+    },
+    "fingerprint-channel-plan.json": {
+      "algorithm": "SHA-256",
+      "channels": [
+        {
+          "administrator_reference": null,
+          "authentication_method_reference": null,
+          "channel_id": "channel_a",
+          "control_domain_reference": null,
+          "independence_requirement": "Separate administrator, credentials, infrastructure and control plane.",
+          "independent_retrieval_reference": null,
+          "infrastructure_reference": null,
+          "publication_receipt_reference": null,
+          "status": "NOT_VERIFIED"
+        },
+        {
+          "administrator_reference": null,
+          "authentication_method_reference": null,
+          "channel_id": "channel_b",
+          "control_domain_reference": null,
+          "independence_requirement": "Different administrator, credentials, infrastructure and control plane from Channel A.",
+          "independent_retrieval_reference": null,
+          "infrastructure_reference": null,
+          "publication_receipt_reference": null,
+          "status": "NOT_VERIFIED"
+        }
+      ],
+      "fingerprint_source": "Root public key reference from approved HSM ceremony; no key material stored here.",
+      "schema": "FingerprintPublicationChannelPlan/1",
+      "status": "NOT_VERIFIED",
+      "verification_procedure": [
+        "Derive fingerprint from public-key reference using independently reviewed SHA-256 procedure.",
+        "Publish through Channel A; preserve authenticated publication receipt.",
+        "Publish through Channel B under a different administrator, credentials, infrastructure and control plane.",
+        "Independent witness retrieves both publications directly, not through the publisher.",
+        "Compare exact lowercase fingerprint strings and algorithm; mismatch or unavailable channel means NO-GO.",
+        "Record references and hashes only; never put private keys or secrets in the evidence package."
+      ]
+    },
+    "go-no-go.json": {
+      "ceremony_scheduled": false,
+      "go_criteria": [
+        "All nine seats appointed and identity/authority/independence verified.",
+        "Four-person critical separation verified; no unresolved conflicts.",
+        "All facility/HSM hardware inventory items inspected and ready.",
+        "Two fingerprint channels independently administered and retrieval-tested.",
+        "Repo33 rehearsal passed and open findings closed.",
+        "Evidence kit schemas/forms and Repo32 mapping verified.",
+        "All dependencies complete and participants/facility confirm date and access."
+      ],
+      "live_evaluation": {
+        "ceremony": "NOT_SCHEDULED",
+        "preparation": "INCOMPLETE",
+        "production": "BLOCKED_L0"
+      },
+      "missing_items": [
+        "SEAT_NOT_APPOINTED:root_custodian",
+        "PARTICIPANT_REFERENCE_MISSING:root_custodian",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:root_custodian:appointment_record_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:root_custodian:verification_receipt_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:root_custodian:verified_by_role",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:root_custodian:authority_reference",
+        "IDENTITY_NOT_VERIFIED:root_custodian",
+        "INDEPENDENCE_NOT_VERIFIED:root_custodian",
+        "CONFLICT_DECLARATION_MISSING:root_custodian",
+        "CRITERION_NOT_PASS:root_custodian:identity_verified_in_person",
+        "CRITERION_NOT_PASS:root_custodian:authority_verified",
+        "CRITERION_NOT_PASS:root_custodian:hsm_training_current",
+        "CRITERION_NOT_PASS:root_custodian:no_ca_tsa_auditor_or_witness_role",
+        "SEAT_NOT_APPOINTED:ca_operator",
+        "PARTICIPANT_REFERENCE_MISSING:ca_operator",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:ca_operator:appointment_record_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:ca_operator:verification_receipt_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:ca_operator:verified_by_role",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:ca_operator:authority_reference",
+        "IDENTITY_NOT_VERIFIED:ca_operator",
+        "INDEPENDENCE_NOT_VERIFIED:ca_operator",
+        "CONFLICT_DECLARATION_MISSING:ca_operator",
+        "CRITERION_NOT_PASS:ca_operator:identity_verified_in_person",
+        "CRITERION_NOT_PASS:ca_operator:authority_verified",
+        "CRITERION_NOT_PASS:ca_operator:ca_policy_training_current",
+        "CRITERION_NOT_PASS:ca_operator:not_root_custodian_or_auditor",
+        "SEAT_NOT_APPOINTED:tsa_operator",
+        "PARTICIPANT_REFERENCE_MISSING:tsa_operator",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:tsa_operator:appointment_record_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:tsa_operator:verification_receipt_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:tsa_operator:verified_by_role",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:tsa_operator:authority_reference",
+        "IDENTITY_NOT_VERIFIED:tsa_operator",
+        "INDEPENDENCE_NOT_VERIFIED:tsa_operator",
+        "CONFLICT_DECLARATION_MISSING:tsa_operator",
+        "CRITERION_NOT_PASS:tsa_operator:identity_verified_in_person",
+        "CRITERION_NOT_PASS:tsa_operator:authority_verified",
+        "CRITERION_NOT_PASS:tsa_operator:tsa_policy_training_current",
+        "CRITERION_NOT_PASS:tsa_operator:not_root_custodian_or_ca_operator",
+        "SEAT_NOT_APPOINTED:auditor",
+        "PARTICIPANT_REFERENCE_MISSING:auditor",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:auditor:appointment_record_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:auditor:verification_receipt_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:auditor:verified_by_role",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:auditor:authority_reference",
+        "IDENTITY_NOT_VERIFIED:auditor",
+        "INDEPENDENCE_NOT_VERIFIED:auditor",
+        "CONFLICT_DECLARATION_MISSING:auditor",
+        "CRITERION_NOT_PASS:auditor:identity_verified_in_person",
+        "CRITERION_NOT_PASS:auditor:audit_independence_confirmed",
+        "CRITERION_NOT_PASS:auditor:no_evidence_producer_role",
+        "CRITERION_NOT_PASS:auditor:conflict_reviewed",
+        "SEAT_NOT_APPOINTED:witness_a",
+        "PARTICIPANT_REFERENCE_MISSING:witness_a",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:witness_a:appointment_record_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:witness_a:verification_receipt_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:witness_a:verified_by_role",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:witness_a:authority_reference",
+        "IDENTITY_NOT_VERIFIED:witness_a",
+        "INDEPENDENCE_NOT_VERIFIED:witness_a",
+        "CONFLICT_DECLARATION_MISSING:witness_a",
+        "CRITERION_NOT_PASS:witness_a:identity_verified_in_person",
+        "CRITERION_NOT_PASS:witness_a:witness_independence_confirmed",
+        "CRITERION_NOT_PASS:witness_a:no_producer_role",
+        "CRITERION_NOT_PASS:witness_a:conflict_reviewed",
+        "WITNESS_ORGANIZATION_REFERENCE_MISSING:witness_a",
+        "SEAT_NOT_APPOINTED:witness_b",
+        "PARTICIPANT_REFERENCE_MISSING:witness_b",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:witness_b:appointment_record_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:witness_b:verification_receipt_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:witness_b:verified_by_role",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:witness_b:authority_reference",
+        "IDENTITY_NOT_VERIFIED:witness_b",
+        "INDEPENDENCE_NOT_VERIFIED:witness_b",
+        "CONFLICT_DECLARATION_MISSING:witness_b",
+        "CRITERION_NOT_PASS:witness_b:identity_verified_in_person",
+        "CRITERION_NOT_PASS:witness_b:witness_independence_confirmed",
+        "CRITERION_NOT_PASS:witness_b:different_person_from_witness_a",
+        "CRITERION_NOT_PASS:witness_b:different_control_relationship",
+        "WITNESS_ORGANIZATION_REFERENCE_MISSING:witness_b",
+        "SEAT_NOT_APPOINTED:monitor_operator_a",
+        "PARTICIPANT_REFERENCE_MISSING:monitor_operator_a",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:monitor_operator_a:appointment_record_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:monitor_operator_a:verification_receipt_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:monitor_operator_a:verified_by_role",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:monitor_operator_a:authority_reference",
+        "IDENTITY_NOT_VERIFIED:monitor_operator_a",
+        "INDEPENDENCE_NOT_VERIFIED:monitor_operator_a",
+        "CONFLICT_DECLARATION_MISSING:monitor_operator_a",
+        "CRITERION_NOT_PASS:monitor_operator_a:identity_verified_in_person",
+        "CRITERION_NOT_PASS:monitor_operator_a:monitor_authority_verified",
+        "CRITERION_NOT_PASS:monitor_operator_a:infrastructure_domain_recorded",
+        "CRITERION_NOT_PASS:monitor_operator_a:control_domain_recorded",
+        "MONITOR_DOMAIN_REFERENCE_MISSING:monitor_operator_a:infrastructure_domain_reference",
+        "MONITOR_DOMAIN_REFERENCE_MISSING:monitor_operator_a:control_domain_reference",
+        "SEAT_NOT_APPOINTED:monitor_operator_b",
+        "PARTICIPANT_REFERENCE_MISSING:monitor_operator_b",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:monitor_operator_b:appointment_record_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:monitor_operator_b:verification_receipt_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:monitor_operator_b:verified_by_role",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:monitor_operator_b:authority_reference",
+        "IDENTITY_NOT_VERIFIED:monitor_operator_b",
+        "INDEPENDENCE_NOT_VERIFIED:monitor_operator_b",
+        "CONFLICT_DECLARATION_MISSING:monitor_operator_b",
+        "CRITERION_NOT_PASS:monitor_operator_b:identity_verified_in_person",
+        "CRITERION_NOT_PASS:monitor_operator_b:monitor_authority_verified",
+        "CRITERION_NOT_PASS:monitor_operator_b:different_operator_from_monitor_a",
+        "CRITERION_NOT_PASS:monitor_operator_b:different_infrastructure_and_control_domain",
+        "MONITOR_DOMAIN_REFERENCE_MISSING:monitor_operator_b:infrastructure_domain_reference",
+        "MONITOR_DOMAIN_REFERENCE_MISSING:monitor_operator_b:control_domain_reference",
+        "SEAT_NOT_APPOINTED:owner",
+        "PARTICIPANT_REFERENCE_MISSING:owner",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:owner:appointment_record_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:owner:verification_receipt_reference",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:owner:verified_by_role",
+        "APPOINTMENT_PROOF_REFERENCE_MISSING:owner:authority_reference",
+        "IDENTITY_NOT_VERIFIED:owner",
+        "INDEPENDENCE_NOT_VERIFIED:owner",
+        "CONFLICT_DECLARATION_MISSING:owner",
+        "CRITERION_NOT_PASS:owner:identity_verified_in_person",
+        "CRITERION_NOT_PASS:owner:owner_authority_verified",
+        "CRITERION_NOT_PASS:owner:scope_approval_recorded",
+        "FOUR_PERSON_CORE_NOT_VERIFIED:root_custodian",
+        "FOUR_PERSON_CORE_NOT_VERIFIED:ca_operator",
+        "FOUR_PERSON_CORE_NOT_VERIFIED:tsa_operator",
+        "FOUR_PERSON_CORE_NOT_VERIFIED:auditor",
+        "HARDWARE_NOT_READY:secure_facility",
+        "HARDWARE_NOT_READY:hsm",
+        "HARDWARE_NOT_READY:air_gapped_machine",
+        "HARDWARE_NOT_READY:tamper_evident_storage",
+        "HARDWARE_NOT_READY:dual_control_devices",
+        "HARDWARE_NOT_READY:trusted_boot_media",
+        "HARDWARE_NOT_READY:time_source",
+        "HARDWARE_NOT_READY:secure_evidence_storage",
+        "CHANNEL_FIELD_MISSING:channel_a:administrator_reference",
+        "CHANNEL_FIELD_MISSING:channel_a:infrastructure_reference",
+        "CHANNEL_FIELD_MISSING:channel_a:control_domain_reference",
+        "CHANNEL_FIELD_MISSING:channel_a:authentication_method_reference",
+        "CHANNEL_FIELD_MISSING:channel_a:publication_receipt_reference",
+        "CHANNEL_FIELD_MISSING:channel_a:independent_retrieval_reference",
+        "CHANNEL_NOT_VERIFIED:channel_a",
+        "CHANNEL_FIELD_MISSING:channel_b:administrator_reference",
+        "CHANNEL_FIELD_MISSING:channel_b:infrastructure_reference",
+        "CHANNEL_FIELD_MISSING:channel_b:control_domain_reference",
+        "CHANNEL_FIELD_MISSING:channel_b:authentication_method_reference",
+        "CHANNEL_FIELD_MISSING:channel_b:publication_receipt_reference",
+        "CHANNEL_FIELD_MISSING:channel_b:independent_retrieval_reference",
+        "CHANNEL_NOT_VERIFIED:channel_b",
+        "PREPARATION_TASKS_NOT_COMPLETE",
+        "FACILITY_DATE_NOT_CONFIRMED",
+        "PARTICIPANT_ATTENDANCE_NOT_CONFIRMED"
+      ],
+      "no_go_policy": "Any missing, conflicting, stale or unverifiable prerequisite means NO-GO; no scheduling or ceremony authorization is inferred.",
+      "preparation_status": "INCOMPLETE",
+      "production_trust": "BLOCKED_L0",
+      "schema": "CeremonyPreparationGoNoGo/1",
+      "verdict": "NO_GO"
+    },
+    "live-preparation-evaluation.json": {
+      "ceremony": "NOT_SCHEDULED",
+      "go_no_go": "NO_GO",
+      "preparation": "INCOMPLETE",
+      "production": "BLOCKED_L0",
+      "production_trust": "NOT_VERIFIED",
+      "reason": "No actual participants are appointed/verified; facility and hardware are NOT VERIFIED; channels are NOT VERIFIED; ceremony scheduling requires all go criteria.",
+      "schema": "CeremonyPreparationLiveEvaluation/1"
+    },
+    "participant-appointments.json": {
+      "appointments": [
+        {
+          "appointment_record_reference": null,
+          "appointment_status": "UNAPPOINTED",
+          "authority_reference": null,
+          "conflict_declaration": {
+            "conflicts": [],
+            "mitigation": null,
+            "status": "NOT_SUBMITTED"
+          },
+          "control_domain_reference": null,
+          "criteria": [
+            "identity_verified_in_person",
+            "authority_verified",
+            "hsm_training_current",
+            "no_ca_tsa_auditor_or_witness_role"
+          ],
+          "criteria_results": {
+            "authority_verified": "NOT_VERIFIED",
+            "hsm_training_current": "NOT_VERIFIED",
+            "identity_verified_in_person": "NOT_VERIFIED",
+            "no_ca_tsa_auditor_or_witness_role": "NOT_VERIFIED"
+          },
+          "identity_verification": "NOT_VERIFIED",
+          "independence_verification": "NOT_VERIFIED",
+          "infrastructure_domain_reference": null,
+          "organizational_domain_reference": null,
+          "participant_reference": null,
+          "role_description": "Controls approved HSM custody and root ceremony.",
+          "seat": "root_custodian",
+          "verification_receipt_reference": null,
+          "verified_by_role": null
+        },
+        {
+          "appointment_record_reference": null,
+          "appointment_status": "UNAPPOINTED",
+          "authority_reference": null,
+          "conflict_declaration": {
+            "conflicts": [],
+            "mitigation": null,
+            "status": "NOT_SUBMITTED"
+          },
+          "control_domain_reference": null,
+          "criteria": [
+            "identity_verified_in_person",
+            "authority_verified",
+            "ca_policy_training_current",
+            "not_root_custodian_or_auditor"
+          ],
+          "criteria_results": {
+            "authority_verified": "NOT_VERIFIED",
+            "ca_policy_training_current": "NOT_VERIFIED",
+            "identity_verified_in_person": "NOT_VERIFIED",
+            "not_root_custodian_or_auditor": "NOT_VERIFIED"
+          },
+          "identity_verification": "NOT_VERIFIED",
+          "independence_verification": "NOT_VERIFIED",
+          "infrastructure_domain_reference": null,
+          "organizational_domain_reference": null,
+          "participant_reference": null,
+          "role_description": "Operates CA under approved certificate policy.",
+          "seat": "ca_operator",
+          "verification_receipt_reference": null,
+          "verified_by_role": null
+        },
+        {
+          "appointment_record_reference": null,
+          "appointment_status": "UNAPPOINTED",
+          "authority_reference": null,
+          "conflict_declaration": {
+            "conflicts": [],
+            "mitigation": null,
+            "status": "NOT_SUBMITTED"
+          },
+          "control_domain_reference": null,
+          "criteria": [
+            "identity_verified_in_person",
+            "authority_verified",
+            "tsa_policy_training_current",
+            "not_root_custodian_or_ca_operator"
+          ],
+          "criteria_results": {
+            "authority_verified": "NOT_VERIFIED",
+            "identity_verified_in_person": "NOT_VERIFIED",
+            "not_root_custodian_or_ca_operator": "NOT_VERIFIED",
+            "tsa_policy_training_current": "NOT_VERIFIED"
+          },
+          "identity_verification": "NOT_VERIFIED",
+          "independence_verification": "NOT_VERIFIED",
+          "infrastructure_domain_reference": null,
+          "organizational_domain_reference": null,
+          "participant_reference": null,
+          "role_description": "Operates TSA and produces authenticated timestamp evidence.",
+          "seat": "tsa_operator",
+          "verification_receipt_reference": null,
+          "verified_by_role": null
+        },
+        {
+          "appointment_record_reference": null,
+          "appointment_status": "UNAPPOINTED",
+          "authority_reference": null,
+          "conflict_declaration": {
+            "conflicts": [],
+            "mitigation": null,
+            "status": "NOT_SUBMITTED"
+          },
+          "control_domain_reference": null,
+          "criteria": [
+            "identity_verified_in_person",
+            "audit_independence_confirmed",
+            "no_evidence_producer_role",
+            "conflict_reviewed"
+          ],
+          "criteria_results": {
+            "audit_independence_confirmed": "NOT_VERIFIED",
+            "conflict_reviewed": "NOT_VERIFIED",
+            "identity_verified_in_person": "NOT_VERIFIED",
+            "no_evidence_producer_role": "NOT_VERIFIED"
+          },
+          "identity_verification": "NOT_VERIFIED",
+          "independence_verification": "NOT_VERIFIED",
+          "infrastructure_domain_reference": null,
+          "organizational_domain_reference": null,
+          "participant_reference": null,
+          "role_description": "Independently reviews all ceremony evidence; cannot produce it.",
+          "seat": "auditor",
+          "verification_receipt_reference": null,
+          "verified_by_role": null
+        },
+        {
+          "appointment_record_reference": null,
+          "appointment_status": "UNAPPOINTED",
+          "authority_reference": null,
+          "conflict_declaration": {
+            "conflicts": [],
+            "mitigation": null,
+            "status": "NOT_SUBMITTED"
+          },
+          "control_domain_reference": null,
+          "criteria": [
+            "identity_verified_in_person",
+            "witness_independence_confirmed",
+            "no_producer_role",
+            "conflict_reviewed"
+          ],
+          "criteria_results": {
+            "conflict_reviewed": "NOT_VERIFIED",
+            "identity_verified_in_person": "NOT_VERIFIED",
+            "no_producer_role": "NOT_VERIFIED",
+            "witness_independence_confirmed": "NOT_VERIFIED"
+          },
+          "identity_verification": "NOT_VERIFIED",
+          "independence_verification": "NOT_VERIFIED",
+          "infrastructure_domain_reference": null,
+          "organizational_domain_reference": null,
+          "participant_reference": null,
+          "role_description": "Independent physical witness; no role overlap or self-witnessing.",
+          "seat": "witness_a",
+          "verification_receipt_reference": null,
+          "verified_by_role": null
+        },
+        {
+          "appointment_record_reference": null,
+          "appointment_status": "UNAPPOINTED",
+          "authority_reference": null,
+          "conflict_declaration": {
+            "conflicts": [],
+            "mitigation": null,
+            "status": "NOT_SUBMITTED"
+          },
+          "control_domain_reference": null,
+          "criteria": [
+            "identity_verified_in_person",
+            "witness_independence_confirmed",
+            "different_person_from_witness_a",
+            "different_control_relationship"
+          ],
+          "criteria_results": {
+            "different_control_relationship": "NOT_VERIFIED",
+            "different_person_from_witness_a": "NOT_VERIFIED",
+            "identity_verified_in_person": "NOT_VERIFIED",
+            "witness_independence_confirmed": "NOT_VERIFIED"
+          },
+          "identity_verification": "NOT_VERIFIED",
+          "independence_verification": "NOT_VERIFIED",
+          "infrastructure_domain_reference": null,
+          "organizational_domain_reference": null,
+          "participant_reference": null,
+          "role_description": "Second independent physical witness; independent from witness A.",
+          "seat": "witness_b",
+          "verification_receipt_reference": null,
+          "verified_by_role": null
+        },
+        {
+          "appointment_record_reference": null,
+          "appointment_status": "UNAPPOINTED",
+          "authority_reference": null,
+          "conflict_declaration": {
+            "conflicts": [],
+            "mitigation": null,
+            "status": "NOT_SUBMITTED"
+          },
+          "control_domain_reference": null,
+          "criteria": [
+            "identity_verified_in_person",
+            "monitor_authority_verified",
+            "infrastructure_domain_recorded",
+            "control_domain_recorded"
+          ],
+          "criteria_results": {
+            "control_domain_recorded": "NOT_VERIFIED",
+            "identity_verified_in_person": "NOT_VERIFIED",
+            "infrastructure_domain_recorded": "NOT_VERIFIED",
+            "monitor_authority_verified": "NOT_VERIFIED"
+          },
+          "identity_verification": "NOT_VERIFIED",
+          "independence_verification": "NOT_VERIFIED",
+          "infrastructure_domain_reference": null,
+          "organizational_domain_reference": null,
+          "participant_reference": null,
+          "role_description": "Operates monitor A in distinct infrastructure/control domain.",
+          "seat": "monitor_operator_a",
+          "verification_receipt_reference": null,
+          "verified_by_role": null
+        },
+        {
+          "appointment_record_reference": null,
+          "appointment_status": "UNAPPOINTED",
+          "authority_reference": null,
+          "conflict_declaration": {
+            "conflicts": [],
+            "mitigation": null,
+            "status": "NOT_SUBMITTED"
+          },
+          "control_domain_reference": null,
+          "criteria": [
+            "identity_verified_in_person",
+            "monitor_authority_verified",
+            "different_operator_from_monitor_a",
+            "different_infrastructure_and_control_domain"
+          ],
+          "criteria_results": {
+            "different_infrastructure_and_control_domain": "NOT_VERIFIED",
+            "different_operator_from_monitor_a": "NOT_VERIFIED",
+            "identity_verified_in_person": "NOT_VERIFIED",
+            "monitor_authority_verified": "NOT_VERIFIED"
+          },
+          "identity_verification": "NOT_VERIFIED",
+          "independence_verification": "NOT_VERIFIED",
+          "infrastructure_domain_reference": null,
+          "organizational_domain_reference": null,
+          "participant_reference": null,
+          "role_description": "Operates monitor B in distinct infrastructure/control domain.",
+          "seat": "monitor_operator_b",
+          "verification_receipt_reference": null,
+          "verified_by_role": null
+        },
+        {
+          "appointment_record_reference": null,
+          "appointment_status": "UNAPPOINTED",
+          "authority_reference": null,
+          "conflict_declaration": {
+            "conflicts": [],
+            "mitigation": null,
+            "status": "NOT_SUBMITTED"
+          },
+          "control_domain_reference": null,
+          "criteria": [
+            "identity_verified_in_person",
+            "owner_authority_verified",
+            "scope_approval_recorded"
+          ],
+          "criteria_results": {
+            "identity_verified_in_person": "NOT_VERIFIED",
+            "owner_authority_verified": "NOT_VERIFIED",
+            "scope_approval_recorded": "NOT_VERIFIED"
+          },
+          "identity_verification": "NOT_VERIFIED",
+          "independence_verification": "NOT_VERIFIED",
+          "infrastructure_domain_reference": null,
+          "organizational_domain_reference": null,
+          "participant_reference": null,
+          "role_description": "Approves scope, attends and records owner decisions; cannot self-certify ceremony evidence.",
+          "seat": "owner",
+          "verification_receipt_reference": null,
+          "verified_by_role": null
+        }
+      ],
+      "schema": "CeremonyParticipantAppointmentRegister/1",
+      "status": "PREPARATION_INCOMPLETE"
+    },
+    "preparation-risk-register.json": {
+      "risks": [
+        {
+          "id": "R01",
+          "mitigation": "Appointment register, in-person identity and authority checks; NO-GO on absence.",
+          "risk": "Participant unavailable or substituted",
+          "severity": "HIGH",
+          "status": "OPEN"
+        },
+        {
+          "id": "R02",
+          "mitigation": "Four-person core separation, independent witness/auditor and written conflict mitigation.",
+          "risk": "Role conflict, collusion or self-audit",
+          "severity": "CRITICAL",
+          "status": "OPEN"
+        },
+        {
+          "id": "R03",
+          "mitigation": "Independent inspection of model/firmware, secure facility, dual control and tamper evidence.",
+          "risk": "HSM or facility unsuitable",
+          "severity": "CRITICAL",
+          "status": "OPEN"
+        },
+        {
+          "id": "R04",
+          "mitigation": "Different administrators, infrastructure, credentials and independent retrieval.",
+          "risk": "Fingerprint publication channels share control plane",
+          "severity": "CRITICAL",
+          "status": "OPEN"
+        },
+        {
+          "id": "R05",
+          "mitigation": "Continuous witnessed custody log, sealed handoffs and stop on any gap.",
+          "risk": "Custody evidence gap",
+          "severity": "CRITICAL",
+          "status": "OPEN"
+        },
+        {
+          "id": "R06",
+          "mitigation": "Pin Repo33 schema hashes and Repo32 gate mapping; reverify before ceremony.",
+          "risk": "Evidence kit stale or schema drift",
+          "severity": "HIGH",
+          "status": "OPEN"
+        },
+        {
+          "id": "R07",
+          "mitigation": "Freshness checks and fail-closed acceptance; no ceremony continuation.",
+          "risk": "TSA, revocation or time source unavailable",
+          "severity": "HIGH",
+          "status": "OPEN"
+        },
+        {
+          "id": "R08",
+          "mitigation": "Reference-only forms, strict audit allowlist, no secrets or identity scans.",
+          "risk": "Sensitive data leaks into preparation artifacts",
+          "severity": "HIGH",
+          "status": "OPEN"
+        },
+        {
+          "id": "R09",
+          "mitigation": "Derived GO gate, no manual override, scheduling disabled until every prerequisite passes.",
+          "risk": "Premature GO or scheduling claim",
+          "severity": "CRITICAL",
+          "status": "OPEN"
+        },
+        {
+          "id": "R10",
+          "mitigation": "Persistent labels and production state fixed BLOCKED_L0 until independent real evidence accepted.",
+          "risk": "Rehearsal mistaken for production proof",
+          "severity": "CRITICAL",
+          "status": "OPEN"
+        }
+      ],
+      "schema": "CeremonyPreparationRiskRegister/1"
+    },
+    "preparation-task-tracker.json": {
+      "schema": "CeremonyPreparationTaskTracker/1",
+      "status": "NOT_STARTED",
+      "tasks": [
+        {
+          "completion_evidence": null,
+          "depends_on": [],
+          "exit_criteria": "Signed scope decision; no execution authority implied.",
+          "id": "P01",
+          "owner_role": "owner",
+          "status": "NOT_STARTED",
+          "title": "Approve ceremony scope and appoint owner"
+        },
+        {
+          "completion_evidence": null,
+          "depends_on": [
+            "P01"
+          ],
+          "exit_criteria": "Custodian, CA, TSA and auditor distinct and verified.",
+          "id": "P02",
+          "owner_role": "owner",
+          "status": "NOT_STARTED",
+          "title": "Appoint four-person critical separation"
+        },
+        {
+          "completion_evidence": null,
+          "depends_on": [
+            "P01"
+          ],
+          "exit_criteria": "Both witness identities and independence verified.",
+          "id": "P03",
+          "owner_role": "owner",
+          "status": "NOT_STARTED",
+          "title": "Appoint two independent witnesses"
+        },
+        {
+          "completion_evidence": null,
+          "depends_on": [
+            "P01"
+          ],
+          "exit_criteria": "Operators, infrastructure and control domains distinct.",
+          "id": "P04",
+          "owner_role": "owner",
+          "status": "NOT_STARTED",
+          "title": "Appoint two independent monitor operators"
+        },
+        {
+          "completion_evidence": null,
+          "depends_on": [
+            "P02"
+          ],
+          "exit_criteria": "All mandatory facility/hardware items independently inspected.",
+          "id": "P05",
+          "owner_role": "root_custodian",
+          "status": "NOT_STARTED",
+          "title": "Verify secure facility and hardware inventory"
+        },
+        {
+          "completion_evidence": null,
+          "depends_on": [
+            "P03",
+            "P04"
+          ],
+          "exit_criteria": "Two independently administered channels validated.",
+          "id": "P06",
+          "owner_role": "auditor",
+          "status": "NOT_STARTED",
+          "title": "Approve fingerprint publication channels"
+        },
+        {
+          "completion_evidence": null,
+          "depends_on": [
+            "P02",
+            "P03",
+            "P04"
+          ],
+          "exit_criteria": "All schemas/forms and Repo32 mapping version-checked.",
+          "id": "P07",
+          "owner_role": "auditor",
+          "status": "NOT_STARTED",
+          "title": "Assemble evidence kit and forms"
+        },
+        {
+          "completion_evidence": null,
+          "depends_on": [
+            "P02",
+            "P03",
+            "P04"
+          ],
+          "exit_criteria": "All conflicts declared and independently resolved.",
+          "id": "P08",
+          "owner_role": "owner",
+          "status": "NOT_STARTED",
+          "title": "Complete conflict declarations and readiness reviews"
+        },
+        {
+          "completion_evidence": null,
+          "depends_on": [
+            "P07",
+            "P08"
+          ],
+          "exit_criteria": "Repo33 rehearsal pass evidence reviewed; open findings closed.",
+          "id": "P09",
+          "owner_role": "auditor",
+          "status": "NOT_STARTED",
+          "title": "Confirm rehearsal evidence and corrective actions"
+        },
+        {
+          "completion_evidence": null,
+          "depends_on": [
+            "P05",
+            "P06",
+            "P07",
+            "P08",
+            "P09"
+          ],
+          "exit_criteria": "All go/no-go prerequisites PASS; facility and participants confirm.",
+          "id": "P10",
+          "owner_role": "owner",
+          "status": "NOT_STARTED",
+          "title": "Schedule in-person ceremony appointment"
+        }
+      ]
+    },
+    "schedule-readiness.json": {
+      "facility_date_confirmed": false,
+      "participant_attendance_confirmed": false,
+      "scheduled": false,
+      "schema": "CeremonyScheduleReadiness/1",
+      "status": "NOT_CONFIRMED"
+    }
+  },
+  "preparation": "INCOMPLETE",
+  "production": "BLOCKED_L0",
+  "schema": "CeremonyPreparationOfflineBundle/1"
+}
